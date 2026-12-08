@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:allowBackup="true"
+        android:label="Arranger Style Studio"
+        android:icon="@drawable/brand_logo"
+        android:roundIcon="@drawable/brand_logo"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ArrangerStyleStudio">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
